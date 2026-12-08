@@ -26,6 +26,10 @@ Leaving the name blank creates an unnamed group.
 
 Shortcut: `Option+J`
 
+## Collapse all groups
+
+Collapses every group in the current window.
+Google Chrome only allows four default shortcuts per extension. Please set one yourself at `chrome://extensions/shortcuts`.
 
 ## Install
 
