@@ -1,0 +1,30 @@
+{
+    "manifest_version": 3,
+    "name": "BetterGroupTabs",
+    "version": "1.2.0",
+    "description": "Keyboard shortcuts to create tab groups, switch between them, and add tabs to them.",
+    "minimum_chrome_version": "127",
+    "permissions": ["tabGroups"],
+    "background": { "service_worker": "background.js" },
+    "action": {
+        "default_title": "Move tab to group",
+        "default_popup": "popup.html"
+    },
+    "commands": {
+        "_execute_action": {
+            "suggested_key": { "default": "Alt+G" }
+        },
+        "new-tab-in-group": {
+            "suggested_key": { "default": "Alt+T" },
+            "description": "New tab in the current group"
+        },
+        "create-group": {
+            "suggested_key": { "default": "Alt+C" },
+            "description": "Create a group from the current tab"
+        },
+        "focus-group": {
+            "suggested_key": { "default": "Alt+J" },
+            "description": "Jump to a group"
+        }
+    }
+}
