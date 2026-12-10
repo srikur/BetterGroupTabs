@@ -25,6 +25,9 @@
         "focus-group": {
             "suggested_key": { "default": "Alt+J" },
             "description": "Jump to a group"
+        },
+        "collapse-groups": {
+            "description": "Collapse all groups in the current window"
         }
     }
 }
