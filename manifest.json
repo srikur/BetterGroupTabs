@@ -27,7 +27,7 @@
             "description": "Jump to a group"
         },
         "collapse-groups": {
-            "description": "Collapse all groups in the current window"
+            "description": "Collapse or expand all groups in the current window"
         }
     }
 }
