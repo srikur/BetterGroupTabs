@@ -4,10 +4,20 @@
     "version": "1.2.0",
     "description": "Keyboard shortcuts to create tab groups, switch between them, and add tabs to them.",
     "minimum_chrome_version": "127",
+    "icons": {
+        "16": "icons/16.png",
+        "32": "icons/32.png",
+        "48": "icons/48.png",
+        "128": "icons/128.png"
+    },
     "permissions": ["tabGroups"],
     "background": { "service_worker": "background.js" },
     "action": {
         "default_title": "Move tab to group",
+        "default_icon": {
+            "16": "icons/16.png",
+            "32": "icons/32.png"
+        },
         "default_popup": "popup.html"
     },
     "commands": {
